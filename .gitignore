@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.DS_Store
+*.pyc
+data/raw/
+data/processed/
+models/
+reports/figures/*.png
+reports/baseline/*.csv
+reports/distilbert/*.csv
+

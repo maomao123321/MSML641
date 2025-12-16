@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.82616,
+  "macro_f1": 0.8261557231526386,
+  "figures": {
+    "confusion": "reports/figures/distilbert_confusion.png",
+    "prob_hist": "reports/figures/distilbert_prob_hist.png"
+  }
+}
